@@ -37,16 +37,9 @@ const projects = [
     description:
       'Sitio corporativo de logística internacional México–EE.UU.–Canadá, con cotizador de envíos y un asistente conversacional conectado a una API de LLM.',
     src: 'AbaCargo/AbaCargo1.png',
+    href: 'https://aba-cargo.vercel.app',
     tag: 'Logística Internacional',
     color: '#1f6fd0'
-  },
-  {
-    title: 'Herbolario',
-    description:
-      'Sistema de inventario a medida para un herbolario de Madrid: control de stock, alta de productos y reportes, con escáner de producto asistido por IA.',
-    src: 'Herbolario/Herbolario1.png',
-    tag: 'Inventario y Punto de Venta',
-    color: '#0d3730'
   },
   {
     title: 'PrivScore',
